@@ -4,6 +4,14 @@ Couch is a modern player for the IPTV service you already subscribe to, on Mac, 
 
 **Privacy policy:** [PRIVACY.md](PRIVACY.md)
 
+## Fire TV
+
+Install with the **Downloader** app: enter the address below, then choose Install.
+
+`https://github.com/robert-plant-81/couch-player/raw/main/firetv/Couch-FireTV.apk`
+
+(The first time, allow Downloader to install unknown apps: Settings › My Fire TV › Developer options.)
+
 ## Getting started
 
 1. Open Couch and choose **Add a service**.
